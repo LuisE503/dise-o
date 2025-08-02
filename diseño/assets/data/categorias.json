@@ -1,0 +1,23 @@
+[
+    {
+        "id": "impresion-laser",
+        "name": "Impresión Láser",
+        "description": "Ofrecemos soluciones de impresión láser de alta velocidad y precisión, perfectas para documentos corporativos, folletos y proyectos que demandan una nitidez impecable y costos eficientes por volumen.",
+        "image": "assets/images/services/Impresión láser.png",
+        "products": []
+    },
+    {
+        "id": "gran-formato",
+        "name": "Gran Formato",
+        "description": "Llevamos tus ideas a gran escala. Producimos vallas publicitarias, murales, rotulación de vehículos y banners con colores vibrantes y materiales resistentes, garantizando que tu mensaje destaque y perdure.",
+        "image": "assets/images/services/Gran formato.png",
+        "products": []
+    },
+    {
+        "id": "displays-publicitarios",
+        "name": "Displays Publicitarios",
+        "description": "Diseñamos y fabricamos exhibidores y displays que no solo muestran tu producto, sino que cuentan una historia. Soluciones creativas como roll-ups, stands y tótems para ferias, eventos y puntos de venta.",
+        "image": "assets/images/services/Displays publicitarios.png",
+        "products": []
+    }
+]

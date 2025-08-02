@@ -1,0 +1,18 @@
+{
+    "id": "impresion-laser",
+    "name": "Impresión Láser",
+    "headline": "Precisión y Calidad que se Pueden Tocar",
+    "description": "Nuestra tecnología de impresión láser ofrece una claridad y nitidez incomparables, ideal para proyectos que exigen un acabado profesional y una producción eficiente. Desde reportes corporativos hasta invitaciones de alta gama, garantizamos resultados impecables.",
+    "key_features": [
+        "Resolución ultra alta para textos y gráficos nítidos.",
+        "Velocidad de producción para grandes volúmenes.",
+        "Amplia variedad de papeles y acabados especiales.",
+        "Costo-efectividad en tirajes medianos y largos."
+    ],
+    "gallery": [
+        "assets/images/gallery/laser/foto1.jpg",
+        "assets/images/gallery/laser/foto2.jpg",
+        "assets/images/gallery/laser/foto3.jpg"
+    ],
+    "products": []
+}

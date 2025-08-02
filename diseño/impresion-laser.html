@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- El título se cambiará dinámicamente con JS -->
+    <title>Servicios | Solestec</title> 
+    
+    <link rel="stylesheet" href="assets/fonts/arborea/stylesheet.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/category-styles.css"> <!-- CSS específico para esta página -->
+    
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+    <!-- Se reutiliza el mismo header de la página principal -->
+    <header class="main-header">
+        <!-- ... (copiar y pegar el header del index.html) ... -->
+    </header>
+
+    <main>
+        <section class="category-hero">
+            <h1 id="category-title">Nombre de la Categoría</h1>
+            <p id="category-description">Descripción detallada del servicio.</p>
+        </section>
+
+        <section class="products-grid-section">
+            <div id="products-grid" class="products-grid">
+                <!-- Los productos se cargarán aquí desde el JSON -->
+            </div>
+        </section>
+    </main>
+    
+    <!-- Se reutiliza el mismo footer -->
+    <footer class="main-footer">
+        <!-- ... (copiar y pegar el footer del index.html) ... -->
+    </footer>
+
+    <script>
+        // Pequeño script para cargar los datos de la categoría
+        document.addEventListener('DOMContentLoaded', () => {
+            const categoryFile = 'impresion-laser'; // <--- CAMBIAR ESTO EN CADA HTML
+
+            fetch('assets/data/categorias.json')
+                .then(response => response.json())
+                .then(data => {
+                    const categoryData = data.find(cat => cat.id === categoryFile);
+                    if (categoryData) {
+                        document.title = `${categoryData.name} | Solestec`;
+                        document.getElementById('category-title').textContent = categoryData.name;
+                        document.getElementById('category-description').textContent = categoryData.description;
+                        
+                        const productsGrid = document.getElementById('products-grid');
+                        // Lógica para renderizar productos (cuando los tengas en el JSON)
+                        if(categoryData.products.length === 0){
+                            productsGrid.innerHTML = '<p class="no-products">Próximamente productos disponibles en esta categoría.</p>';
+                        } else {
+                           // ... tu código para mostrar las tarjetas de producto
+                        }
+                    }
+                });
+        });
+    </script>
+    <script src="assets/js/main.js"></script> <!-- Reutilizar el JS principal -->
+</body>
+</html>

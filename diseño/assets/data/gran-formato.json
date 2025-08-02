@@ -1,0 +1,17 @@
+{
+    "id": "gran-formato",
+    "name": "Gran Formato",
+    "headline": "Impacto Visual sin Límites",
+    "description": "Transformamos espacios y capturamos miradas con nuestras soluciones de impresión en gran formato. Utilizamos materiales de alta durabilidad y tintas resistentes para crear piezas que comunican tu mensaje a lo grande, tanto en interiores como en exteriores.",
+    "key_features": [
+        "Impresión sobre lona, vinilo, rígidos y más.",
+        "Colores vibrantes y resistentes a la intemperie.",
+        "Ideal para vallas, rotulación vehicular y murales.",
+        "Asesoría en diseño e instalación."
+    ],
+    "gallery": [
+        "assets/images/gallery/formato/foto1.jpg",
+        "assets/images/gallery/formato/foto2.jpg"
+    ],
+    "products": []
+}

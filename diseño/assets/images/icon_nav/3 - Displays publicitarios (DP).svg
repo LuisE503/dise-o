@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 512 512">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #002496;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M136.2,224l52.5-46.7,67.4,59.9,33.7-30,86.2,76.6v-133.8h-239.7v74Z"/>
+  <path class="cls-1" d="M289.7,244.8l-33.7,30-67.4-59.9-52.5,46.7v40.3h217.7l-64.1-57h0Z"/>
+  <path class="cls-1" d="M106.2,449.8h299.6v45.9H106.2v-45.9Z"/>
+  <path class="cls-1" d="M136.2,330v91.8h239.7v-91.8h-239.7ZM181.2,389.9v-28.1h149.7v28.1h-149.7Z"/>
+  <path class="cls-1" d="M136.2,122h239.7V44.4h26.2v-28.1H109.9v28.1h26.2v77.6h0ZM181.2,62.2h149.7v28.1h-149.7v-28.1Z"/>
+</svg>
